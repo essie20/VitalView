@@ -1,0 +1,38 @@
+# C++ / CMake
+build/
+Build/
+bin/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+CMakeCache.txt
+CMakeFiles/
+CMakeSettings.json
+cmake_install.cmake
+Makefile
+_deps/
+
+# Qt
+*.user
+*.user.*
+.qtcreator/
+Thumbs.db
+*.qmlc
+*.jsc
+*.autosave
+
+# IDEs
+.vscode/
+.idea/
+
+# Sensitive / Temp
+qt.txt
+*.log
+
+# OS
+.DS_Store
+Desktop.ini

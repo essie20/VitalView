@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>ui/Main.qml</file>
+        <file>ui/VitalCard.qml</file>
+        <file>ui/NetworkPanel.qml</file>
+    </qresource>
+</RCC>
