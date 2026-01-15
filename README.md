@@ -5,9 +5,12 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows)](https://www.microsoft.com/windows)
 [![License](https://img.shields.io/badge/License-Demo-lightgrey)]()
 
-A real-time patient monitoring dashboard demonstrating C++/Qt/QML development skills for medical device software. Built as a portfolio project for the **Nexstim Software Trainee** position.
+A real-time patient monitoring dashboard demonstrating C++/Qt/QML development skills for medical device software.
 
-![VitalView Screenshot](docs/screenshot.png)
+AI was used in development.
+
+<img width="1402" height="825" alt="image" src="https://github.com/user-attachments/assets/6fea3f89-e193-440d-beca-330470b5e6c0" />
+
 
 ---
 
